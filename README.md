@@ -1,7 +1,7 @@
 # Hi, I'm Guilherme! Software Engineer | VR Unity Programmer
 [LinkedIn](https://www.linkedin.com/in/freire-guilherme)
 
-[CV](https://drive.google.com/file/d/1g2Pe8FSXlSC_umqzyZNWOg19g8SlP5iy/view?usp=sharing)
+[CV](https://drive.google.com/file/d/1JyfkHAcGwAZ51KpBj_daZWUAACZTxx2W/view?usp=sharing)
 
 ## Software Development Studios:
 [Venturion VR](https://en.venturion.com.br/) (2018 - 2025)
